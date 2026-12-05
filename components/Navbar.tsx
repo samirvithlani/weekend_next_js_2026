@@ -14,6 +14,7 @@ export default function Navbar(){
             <NavLink href="/demo/dynamic">dynamic</NavLink>
             <NavLink href="/demo/isr">ISR</NavLink>
             <NavLink href="/demo/db">DB</NavLink>
+            <NavLink href="/food">FOOD FORM</NavLink>
         </nav>
     )
 }
