@@ -3,10 +3,10 @@
 import axios from "axios";
 import { useForm } from "react-hook-form";
 
-type FormValues = {
+export type FormValues = {
   name: string;
-  price: number;
-  stock: number;
+  price: string;
+  stock: string;
 };
 
 export default function ContactForm() {
